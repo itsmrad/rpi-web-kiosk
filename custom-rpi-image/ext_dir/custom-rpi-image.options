@@ -1,0 +1,5 @@
+DEVICE_HOSTNAME=SYUNIQE_RPI_WEB_KIOSK
+device_user1=syuniqe
+device_user1pass=syuniqe
+IMAGE_NAME=syuniqe_rpi_web_kiosk
+kiosk_homepage_url=http://localhost:5173/

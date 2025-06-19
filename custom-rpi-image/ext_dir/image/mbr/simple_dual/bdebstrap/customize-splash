@@ -1,0 +1,14 @@
+#!/bin/bash
+
+set -eu
+
+# configure the splashscreen
+mkdir -p $1/usr/share/plymouth/themes/syuniqe
+chmod 755 $1/usr/share/plymouth/themes/syuniqe
+
+rsync -a ${IGIMAGE}/plymouth/themes/syuniqe $1/usr/share/plymouth/themes/
+
+chmod 644 $1/usr/share/plymouth/themes/syuniqe/*
+
+# set the default theme to syuniqe
+chroot $1 plymouth-set-default-theme syuniqe

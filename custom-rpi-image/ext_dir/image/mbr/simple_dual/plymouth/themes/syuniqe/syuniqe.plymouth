@@ -1,0 +1,8 @@
+[Plymouth Theme]
+Name=Syuniqe
+Description=A Syuniqe themed splash screen
+ModuleName=script
+
+[script]
+ImageDir=/usr/share/plymouth/themes/syuniqe/
+ScriptFile=/usr/share/plymouth/themes/syuniqe/syuniqe.script
